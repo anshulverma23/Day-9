@@ -7,7 +7,7 @@ const connectToDB = require('./src/config/database')
 connectToDB()
 
 
-
+connectToDB()
 
 
 app.listen(3000, ()=>{
